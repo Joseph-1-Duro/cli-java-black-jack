@@ -1,0 +1,13 @@
+public enum State {
+    NOT_STARTED,
+    BETTING,
+    PLAYER_TURN,
+    DEALER_TURN,
+    PLAYER_BUST,
+    DEALER_BUST,
+    PLAYER_BLACKJACK,
+    PLAYER_WIN,
+    DEALER_WIN,
+    PUSH,
+    GAME_OVER
+}
